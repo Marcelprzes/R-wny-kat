@@ -1,0 +1,503 @@
+* {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+}
+html, body {
+    height: auto;
+    overflow-x: hidden !important;;
+    scroll-behavior: auto !important;
+}
+
+header{
+    color: #c5a880;
+    letter-spacing: 0.1em;
+    position: fixed;
+    top: 20px; 
+    left: 0;
+    right: 0;
+    margin: 0 auto; 
+    width: 70%; 
+    max-width: 1300px;
+    height: 70px;   
+    background: rgba(33, 37, 41, 0.75); 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6vw;      
+    padding: 0 30px;
+    z-index: 999;  
+    transition: transform 0.3s ease; 
+}
+
+.header-hidden {
+    transform: translateY(-250px);
+}
+
+nav ul {
+    display: flex;
+    gap: 5vw;
+    list-style-type: none;
+}
+
+
+nav a {
+    color: #f8f9fa;
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+}
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px; 
+    width: 0;
+    height: 2px;
+    background-color: #f8f9fa;
+    transition: width 0.3s ease; 
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+#rezerwacja{
+    letter-spacing: 0.1em;
+    font-weight: bold;
+    text-decoration: none;
+    color: #212529;
+    background-color: #c5a880;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 12px 24px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+#rezerwacja:hover{
+    color:  #c5a880;
+    background-color: #212529;
+    box-shadow: inset 0 0 0 2px #c5a880;
+}
+
+#zdjmain{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#logo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -0;
+}
+
+main{
+    flex: 1;
+    color: #f8f9fa;
+}
+
+#home{
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;
+    align-items: flex-start; 
+    color: #f8f9fa;
+
+}
+.teksty{
+    display: flex;
+    flex-direction: column;   
+    align-items: flex-start;  
+    text-align: left; 
+    padding: 120px 80px;
+    max-width: 550px;
+    font-size: 25px;
+    text-shadow: 2px 2px 4px #212529;
+}
+.teksty p{
+    font-style: italic;
+}
+.przyciski{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+
+}
+
+.przyciski a{
+    text-decoration: none;
+    color: #f8f9fa;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 12px 24px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    letter-spacing: 0.12rem;
+    font-size: 20px;
+}
+.przyciski a:hover{
+    box-shadow: inset 0 0 0 2px #c5a880;
+    color: #c5a880;
+
+}
+
+#about{
+    background: rgba(21, 24, 26, 0.75); 
+    backdrop-filter: blur(15px);     
+    -webkit-backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255, 255, 255, 0.05); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;  
+    text-align: center;
+    padding: 80px 10%;
+}
+.opis h1 {
+    font-size: 50px;
+}
+.opis p {
+    font-size: 20px;
+    width: 50%;
+    display: inline-block
+}
+
+.atuty {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.atut {
+    flex: 1;
+    border-left: 2px solid #c5a880;
+    padding-left: 20px;
+}
+
+.atut h2{
+    font-size: 35px;
+}
+
+.atut p {
+    font-size: 25px;
+}
+#contact {
+    background-color: #111315;
+    color: #f8f9fa;
+    padding: 80px 10% 30px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+
+}
+
+#contact h3, #contact h4 {
+    color: #c5a880;
+    margin-bottom: 20px;
+}
+
+#contact h1{
+    color: #c5a880;
+    font-size: 45px;
+}
+
+.kontakty {
+    display: flex;
+    flex-direction: row;      
+    justify-content: space-between; 
+    gap: 50px;                 
+    width: 60%;
+    margin-top: 40px;
+    align-items: stretch;
+}
+
+.kontakt-lewy, .kontakt-prawy {
+    flex: 1;
+    text-align: left;      
+}
+.kontakt-prawy iframe {
+    width: 100%;     
+    border-radius: 8px;     
+    margin-top: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); 
+}
+.dni {
+    font-weight: bold;
+}
+.kontakt-blok h3, .godziny h3, .kontakt-prawy h3 {
+    margin-top: 0px;
+    margin-bottom: 6px !important;
+}
+.kontakt-blok p {
+    margin: 0px;
+}
+.kontakt-lewy a{
+    color:inherit;
+    text-decoration: none;
+}
+.kontakt-lewy {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    gap: 17px;                 
+}
+.godziny p {
+    margin-top: 0px;
+    margin-bottom: 8px;
+}
+.godziny p:last-child {
+    margin-bottom: 0px; 
+} 
+
+#rezerwacja3{
+    letter-spacing: 0.1em;
+    font-weight: bold;
+    text-decoration: none;
+    color: #212529;
+    background-color: #c5a880;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 12px 24px;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+#rezerwacja3:hover{
+    color:  #c5a880;
+    background-color: #212529;
+    box-shadow: inset 0 0 0 2px #c5a880;
+}
+
+footer {
+    background-color: #0d0e10; 
+    width: 100%;
+    padding: 25px 0; 
+    border-top: 1px solid rgba(197, 168, 128, 0.1); 
+    box-sizing: border-box;
+}
+
+.footer-content {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content p {
+    color: #a0a5ab;
+    font-size: 14px;
+    margin: 0 0 6px 0; 
+    font-weight: normal;
+}
+
+.footer-content .footer-sub {
+    color: #60656a; 
+    font-size: 12px;
+    margin: 0;
+}
+
+.social i {
+    font-size: 53px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color: #c5a880;
+}
+
+
+
+
+
+
+@media (min-width: 1025px) and (max-width: 1379px) {
+    header {
+        width: 90vw;
+    }
+
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    header {
+        width: 90vw;        
+        gap: 20px;          
+        padding: 15px 25px; 
+        flex-direction: row; 
+        justify-content: space-between; 
+        margin: 0 auto;
+        position: fixed;
+
+    }
+    .atuty {
+        display: table-column;
+        gap: 20px;
+        padding: 40px;
+    }
+    nav ul {
+        gap: 20px; 
+    }
+
+    .kontakty {
+        width: 85%;
+    }
+    
+}
+
+@media (max-width: 768px) {
+    
+header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: fixed;
+        top: 10px;
+        left: 0%;     
+        width: 90%;    
+        transform: none; 
+        height: auto;
+        padding: 15px 20px;
+        gap: 15px;
+        border-radius: 20px;
+        box-sizing: border-box;
+    }
+nav .nav-container ul {
+    flex-direction: column;
+    align-items: center;    
+    gap: 10px;             
+}
+
+nav a {
+    font-size: 14px;
+}
+    nav ul {
+        gap: 20px;
+        padding: 0;
+    }
+
+    #rezerwacja {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+  
+    .teksty {
+        align-items: center;
+        text-align: center;
+        padding-left: 20px !important; 
+        padding-right: 20px !important;
+        margin: 0 auto; 
+    }
+
+    .teksty h1 {
+        font-size: 32px; 
+        text-align: center;
+    }
+
+    .przyciski {
+        flex-direction: column; 
+        gap: 15px;
+    }
+
+    .przyciski a {
+        font-size: 16px;
+        text-align: center;
+        white-space: normal; 
+    }
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        width: 100%;
+        overflow-x: hidden; 
+    }
+
+    #about {
+        padding: 60px 20px;
+    }
+
+    .opis h1 {
+        font-size: 32px;
+    }
+
+    .opis p {
+        width: 100%; 
+        font-size: 16px;
+    }
+
+    .atuty {
+        flex-direction: column; 
+        gap: 25px;
+    }
+
+    .atut h2 {
+        font-size: 26px;
+    }
+
+    .atut p {
+        font-size: 18px;
+    }
+
+
+    #contact {
+        padding: 60px 20px 30px 20px;
+    }
+
+    #contact h1 {
+        font-size: 36px;
+    }
+
+    #contact h2 {
+        font-size: 20px;
+    }
+
+    .kontakty {
+        flex-direction: column; 
+        width: 100%;
+        gap: 40px;
+    }
+
+    .kontakt-lewy, .kontakt-prawy {
+        text-align: center; 
+    }
+
+    .social i {
+        font-size: 40px; 
+        padding: 0 10px;
+    }
+
+    #rezerwacja3 {
+        display: inline-block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
